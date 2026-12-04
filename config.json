@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /config.json
+---
+{{ site.data.config | jsonify }}

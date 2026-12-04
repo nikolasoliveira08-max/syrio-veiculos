@@ -1,5 +1,24 @@
-(() => {
+(async () => {
   const $ = (s, el = document) => el.querySelector(s);
+
+  /* ---------- Dados (editados pelo painel Pages CMS) ---------- */
+  const getJSON = (url) => fetch(url, { cache: "no-cache" }).then((r) => r.json());
+  const [CONFIG, ESTOQUE] = await Promise.all([getJSON("config.json"), getJSON("estoque.json").catch(() => ({}))]);
+  const CARROS = Object.entries(ESTOQUE || {}).map(([id, c]) => ({
+    ...c,
+    id,
+    ano: String(c.ano ?? ""),
+    km: Number(c.km) || 0,
+    preco: Number(c.preco) || 0,
+    fipe: Number(c.fipe) || 0,
+    status: c.status || "disponivel",
+    fotos: (Array.isArray(c.fotos) ? c.fotos : c.fotos ? [c.fotos] : []).filter(Boolean),
+    opcionais: (c.opcionais || []).filter(Boolean),
+  }));
+  document.querySelectorAll("[data-cfg]").forEach((el) => {
+    const v = CONFIG[el.dataset.cfg];
+    if (v) el.textContent = v;
+  });
   const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
   const kmFmt = (n) => (n ? n.toLocaleString("pt-BR") + " km" : "—");
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

@@ -1,0 +1,4 @@
+# Jekyll (GitHub Pages) só é usado para juntar os dados do painel em estoque.json e config.json
+exclude:
+  - tools
+  - README.md

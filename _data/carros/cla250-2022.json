@@ -1,0 +1,42 @@
+{
+  "marca": "Mercedes-Benz",
+  "modelo": "CLA 250",
+  "versao": "2.0 Turbo 224cv · Blindado Nível III-A",
+  "ano": "2022",
+  "km": 29000,
+  "cambio": "Automático 8 marchas",
+  "combustivel": "Gasolina",
+  "cor": "Azul",
+  "preco": 259990,
+  "fipe": 0,
+  "status": "disponivel",
+  "destaque": true,
+  "agenciado": false,
+  "leilao": "",
+  "fotos": [
+    "/img/carros/cla250-2022-01.jpg",
+    "/img/carros/cla250-2022-02.jpg",
+    "/img/carros/cla250-2022-03.jpg",
+    "/img/carros/cla250-2022-04.jpg",
+    "/img/carros/cla250-2022-05.jpg",
+    "/img/carros/cla250-2022-06.jpg",
+    "/img/carros/cla250-2022-07.jpg",
+    "/img/carros/cla250-2022-08.jpg",
+    "/img/carros/cla250-2022-09.jpg",
+    "/img/carros/cla250-2022-10.jpg",
+    "/img/carros/cla250-2022-11.jpg",
+    "/img/carros/cla250-2022-12.jpg",
+    "/img/carros/cla250-2022-13.jpg"
+  ],
+  "descricao": "Um exemplar para quem procura sofisticação, segurança, desempenho e procedência em um único veículo. CLA 250 extremamente bem cuidado, com baixa quilometragem, histórico completo na Mercedes-Benz e blindagem Rino de alto padrão. Todas as revisões feitas na concessionária Mercedes — a última agora, aos 29.000 km. Veículo totalmente revisado e sem detalhes. Menor valor do Brasil para um CLA 250 blindado.",
+  "opcionais": [
+    "Blindagem Rino Nível III-A",
+    "Revisões da blindagem em dia + 3 anos de garantia",
+    "1 ano de garantia Mercedes-Benz",
+    "Revisões na concessionária",
+    "Pneus novos",
+    "Baterias novas",
+    "Laudo cautelar aprovado",
+    "Não é leilão"
+  ]
+}

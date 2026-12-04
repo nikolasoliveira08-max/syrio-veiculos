@@ -1,0 +1,38 @@
+{
+  "marca": "Volkswagen",
+  "modelo": "Fusca",
+  "versao": "2.0 TSI · Stage 2",
+  "ano": "2013",
+  "km": 90000,
+  "cambio": "Automático DSG 6 marchas",
+  "combustivel": "Gasolina",
+  "cor": "Prata",
+  "preco": 94990,
+  "fipe": 0,
+  "status": "disponivel",
+  "destaque": false,
+  "agenciado": false,
+  "leilao": "Pequena monta",
+  "fotos": [
+    "/img/carros/fusca-2013-01.jpg",
+    "/img/carros/fusca-2013-02.jpg",
+    "/img/carros/fusca-2013-03.jpg",
+    "/img/carros/fusca-2013-04.jpg",
+    "/img/carros/fusca-2013-05.jpg",
+    "/img/carros/fusca-2013-06.jpg",
+    "/img/carros/fusca-2013-07.jpg",
+    "/img/carros/fusca-2013-08.jpg",
+    "/img/carros/fusca-2013-09.jpg"
+  ],
+  "descricao": "Um exemplar especial, cada vez mais raro de encontrar — principalmente nesse nível de conservação. Design icônico, desempenho e personalidade. Todo revisado. Transparência: possui histórico de leilão (pequena monta). O veículo chegou pronto para nós; não sabemos onde, nem se foi feito algum reparo de colisão.",
+  "opcionais": [
+    "Teto solar elétrico",
+    "Som Fender Premium + subwoofer original",
+    "Faróis em LED",
+    "Controle de estabilidade e tração",
+    "ABS",
+    "Airbags",
+    "Stage 2 + escapamento esportivo",
+    "Todo revisado"
+  ]
+}

@@ -1,0 +1,150 @@
+media:
+  input: img/carros
+  output: /img/carros
+
+content:
+  - name: carros
+    label: Estoque de carros
+    icon: car
+    type: collection
+    path: _data/carros
+    format: json
+    filename: "{marca}-{modelo}-{ano}.json"
+    create:
+      label: Cadastrar carro
+    view:
+      fields: [modelo, marca, ano, preco, status]
+      primary: modelo
+      sort: [modelo, ano, preco]
+      search: [modelo, marca, versao]
+      default:
+        sort: modelo
+        order: asc
+    fields:
+      - name: marca
+        label: Marca
+        type: string
+        required: true
+        description: "Ex.: Volkswagen, Mercedes-Benz, Hyundai"
+      - name: modelo
+        label: Modelo
+        type: string
+        required: true
+        description: "Ex.: Taos, CLA 250, HB20"
+      - name: versao
+        label: Versão
+        type: string
+        description: "Ex.: Highline 250 TSI 1.4 Turbo"
+      - name: ano
+        label: Ano
+        type: string
+        required: true
+        description: "Ex.: 2022 ou 2021/2022"
+      - name: status
+        label: Situação
+        type: select
+        default: disponivel
+        options:
+          values:
+            - value: disponivel
+              label: Disponível
+            - value: reservado
+              label: Reservado
+            - value: vendido
+              label: Vendido
+      - name: preco
+        label: Preço (R$)
+        type: number
+        default: 0
+        options:
+          min: 0
+        description: "Só números, sem pontos. Ex.: 119990. Deixe 0 para mostrar 'Consulte'."
+      - name: fipe
+        label: Valor FIPE (R$)
+        type: number
+        default: 0
+        options:
+          min: 0
+        description: "Opcional. Se for maior que o preço, o site mostra quanto está abaixo da FIPE."
+      - name: km
+        label: Quilometragem
+        type: number
+        default: 0
+        options:
+          min: 0
+        description: "Só números. Ex.: 63000"
+      - name: cambio
+        label: Câmbio
+        type: string
+        description: "Ex.: Automático 6 marchas"
+      - name: combustivel
+        label: Combustível
+        type: select
+        default: Flex
+        options:
+          values: [Flex, Gasolina, Etanol, Diesel, Híbrido, Elétrico]
+      - name: cor
+        label: Cor
+        type: string
+      - name: fotos
+        label: Fotos
+        type: image
+        description: "A primeira foto é a capa. Arraste para mudar a ordem."
+        options:
+          multiple:
+            max: 30
+          extensions: [jpg, jpeg, png, webp]
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: opcionais
+        label: Opcionais e destaques
+        type: string
+        list: true
+        description: "Um item por linha. Ex.: Bancos em couro"
+      - name: destaque
+        label: Mostrar como destaque
+        type: boolean
+        default: false
+      - name: agenciado
+        label: Carro de cliente (agenciamento)
+        type: boolean
+        default: false
+      - name: leilao
+        label: Histórico de leilão
+        type: string
+        description: "Deixe vazio se NÃO for de leilão. Se for, escreva o tipo. Ex.: Pequena monta"
+
+  - name: config
+    label: Contato e valores
+    icon: settings
+    type: file
+    path: _data/config.json
+    format: json
+    fields:
+      - name: whatsapp
+        label: WhatsApp
+        type: string
+        required: true
+        description: "Com 55 + DDD, só números. Ex.: 5511969182382"
+      - name: instagram
+        label: Instagram (sem @)
+        type: string
+      - name: cidade
+        label: Cidade
+        type: string
+      - name: endereco
+        label: Endereço
+        type: string
+        description: "Deixe vazio para não mostrar"
+      - name: horario
+        label: Horário de atendimento
+        type: string
+      - name: taxa_contratacao
+        label: Taxa de contratação do agenciamento (R$)
+        type: string
+        description: "Como aparece no site. Ex.: 1.299,00"
+      - name: comissao
+        label: Comissão de venda
+        type: string
+        description: "Ex.: 4%"

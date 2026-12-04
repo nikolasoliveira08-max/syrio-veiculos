@@ -1,0 +1,38 @@
+{
+  "marca": "Mercedes-Benz",
+  "modelo": "GLA 200",
+  "versao": "Style 1.6 Turbo Flex 156cv",
+  "ano": "2018",
+  "km": 97000,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "cor": "Cinza",
+  "preco": 94990,
+  "fipe": 103000,
+  "status": "disponivel",
+  "destaque": false,
+  "agenciado": false,
+  "leilao": "",
+  "fotos": [
+    "/img/carros/gla-2018-01.jpg",
+    "/img/carros/gla-2018-02.jpg",
+    "/img/carros/gla-2018-03.jpg",
+    "/img/carros/gla-2018-04.jpg",
+    "/img/carros/gla-2018-05.jpg",
+    "/img/carros/gla-2018-06.jpg",
+    "/img/carros/gla-2018-07.jpg",
+    "/img/carros/gla-2018-08.jpg",
+    "/img/carros/gla-2018-09.jpg"
+  ],
+  "descricao": "Um SUV premium que combina elegância, conforto e a qualidade Mercedes-Benz, em uma configuração extremamente agradável para o dia a dia. Veículo muito bem apresentado, revisado e preparado para o próximo proprietário, sem histórico de leilão ou colisão. Tabela de referência: aproximadamente R$ 103.000.",
+  "opcionais": [
+    "Sem passagem por leilão",
+    "Sem histórico de batida",
+    "Toda revisada",
+    "Pneus novos",
+    "Alinhamento e balanceamento",
+    "Óleo Castrol e filtro novos",
+    "Aditivo de arrefecimento novo",
+    "Polimento técnico + higienização"
+  ]
+}
