@@ -1,0 +1,39 @@
+name: Otimizar fotos
+
+# Quando o painel (Pages CMS) sobe fotos novas, reduz para no máximo 1400px
+# e recompacta, mantendo o mesmo nome de arquivo para não quebrar o cadastro.
+on:
+  push:
+    branches: [main]
+    paths: ["img/carros/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: otimizar-fotos
+  cancel-in-progress: false
+
+jobs:
+  otimizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet Pillow==11.0.0
+      - name: Reduzir fotos grandes
+        run: python tools/otimizar_fotos.py img/carros
+      - name: Salvar e republicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Nada para otimizar"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Otimiza fotos enviadas pelo painel"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

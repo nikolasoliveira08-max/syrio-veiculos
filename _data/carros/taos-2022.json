@@ -9,8 +9,8 @@
   "cor": "Cinza",
   "preco": 119990,
   "fipe": 128430,
-  "status": "disponivel",
-  "destaque": true,
+  "status": "vendido",
+  "destaque": false,
   "agenciado": false,
   "leilao": "",
   "fotos": [
