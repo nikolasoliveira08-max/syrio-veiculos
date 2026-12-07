@@ -3,16 +3,13 @@
   "modelo": "GLA 200",
   "versao": "Style 1.6 Turbo Flex 156cv",
   "ano": "2018",
+  "status": "disponivel",
+  "preco": 88000,
+  "fipe": 100000,
   "km": 97000,
   "cambio": "Automático",
   "combustivel": "Flex",
   "cor": "Cinza",
-  "preco": 94990,
-  "fipe": 103000,
-  "status": "disponivel",
-  "destaque": false,
-  "agenciado": false,
-  "leilao": "",
   "fotos": [
     "/img/carros/gla-2018-01.jpg",
     "/img/carros/gla-2018-02.jpg",
@@ -34,5 +31,7 @@
     "Óleo Castrol e filtro novos",
     "Aditivo de arrefecimento novo",
     "Polimento técnico + higienização"
-  ]
+  ],
+  "destaque": false,
+  "agenciado": false
 }
