@@ -3,16 +3,13 @@
   "modelo": "CLA 250",
   "versao": "2.0 Turbo 224cv · Blindado Nível III-A",
   "ano": "2022",
+  "status": "disponivel",
+  "preco": 249990,
+  "fipe": 0,
   "km": 29000,
   "cambio": "Automático 8 marchas",
   "combustivel": "Gasolina",
   "cor": "Azul",
-  "preco": 259990,
-  "fipe": 0,
-  "status": "disponivel",
-  "destaque": true,
-  "agenciado": false,
-  "leilao": "",
   "fotos": [
     "/img/carros/cla250-2022-01.jpg",
     "/img/carros/cla250-2022-02.jpg",
@@ -38,5 +35,7 @@
     "Baterias novas",
     "Laudo cautelar aprovado",
     "Não é leilão"
-  ]
+  ],
+  "destaque": true,
+  "agenciado": false
 }
