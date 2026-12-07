@@ -3,16 +3,13 @@
   "modelo": "Sportage",
   "versao": "2.0 LX Flex 167cv · Blindada Hi-Tech III-A",
   "ano": "2019",
+  "status": "disponivel",
+  "preco": 95000,
+  "fipe": 0,
   "km": 76000,
   "cambio": "Automático",
   "combustivel": "Flex",
   "cor": "Preto",
-  "preco": 99990,
-  "fipe": 0,
-  "status": "disponivel",
-  "destaque": true,
-  "agenciado": false,
-  "leilao": "",
   "fotos": [
     "/img/carros/sportage-2019-01.jpg",
     "/img/carros/sportage-2019-02.jpg",
@@ -40,5 +37,7 @@
     "Rodas de liga leve",
     "Airbags",
     "Freios ABS"
-  ]
+  ],
+  "destaque": true,
+  "agenciado": false
 }
