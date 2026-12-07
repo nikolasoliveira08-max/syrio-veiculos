@@ -3,16 +3,13 @@
   "modelo": "Taos",
   "versao": "Highline 250 TSI 1.4 Turbo",
   "ano": "2022",
+  "status": "vendido",
+  "preco": 110000,
+  "fipe": 128430,
   "km": 63000,
   "cambio": "Automático 6 marchas",
   "combustivel": "Flex",
   "cor": "Cinza",
-  "preco": 119990,
-  "fipe": 128430,
-  "status": "vendido",
-  "destaque": false,
-  "agenciado": false,
-  "leilao": "",
   "fotos": [
     "/img/carros/taos-2022-01.jpg",
     "/img/carros/taos-2022-02.jpg",
@@ -43,5 +40,7 @@
     "6 airbags",
     "Laudo cautelar aprovado",
     "Sem histórico de leilão"
-  ]
+  ],
+  "destaque": false,
+  "agenciado": false
 }
