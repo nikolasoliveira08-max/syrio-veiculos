@@ -3,16 +3,13 @@
   "modelo": "HB20",
   "versao": "1.6 Comfort Style",
   "ano": "2016",
+  "status": "vendido",
+  "preco": 51500,
+  "fipe": 57000,
   "km": 145000,
   "cambio": "Automático 6 marchas",
   "combustivel": "Flex",
   "cor": "Branco",
-  "preco": 54990,
-  "fipe": 57000,
-  "status": "vendido",
-  "destaque": false,
-  "agenciado": false,
-  "leilao": "",
   "fotos": [
     "/img/carros/hb20-2016-01.jpg",
     "/img/carros/hb20-2016-02.jpg",
@@ -50,5 +47,7 @@
     "Freios ABS",
     "ISOFIX",
     "Banco do motorista com ajuste de altura"
-  ]
+  ],
+  "destaque": false,
+  "agenciado": false
 }
